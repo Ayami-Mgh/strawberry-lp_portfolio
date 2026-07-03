@@ -1,0 +1,469 @@
+@charset "UTF-8";
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 390px;
+}
+
+body {
+  font-family: "Yu Gothic", "YuGothic", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  color: #333333;
+  background: #ffffff;
+  font-size: 13px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrapper {
+  width: 390px;
+  overflow: hidden;
+  position: relative;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+ul, ol, dl {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
+  font-weight: 600;
+  color: #333333;
+}
+
+section, header, footer {
+  width: 390px;
+  position: relative;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #e2555f;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.eyebrow--center {
+  text-align: center;
+}
+
+.price {
+  color: #e2555f;
+}
+
+.price__num {
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "Yu Mincho", serif;
+}
+
+.price__yen {
+  font-size: 16px;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.price small {
+  font-size: 12px;
+  color: #777777;
+}
+
+/* ---------- 1. HEADER ---------- */
+.hero__photo {
+  width: 390px;
+  height: 320px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #e2555f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+/* ---------- 2. CATCH ---------- */
+.catch {
+  padding: 28px 20px 24px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.catch h1 {
+  font-size: 19px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.tags {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tags li {
+  border: 1px solid #e2555f;
+  color: #e2555f;
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+/* ---------- 3. CHECK ---------- */
+.problem {
+  background: #fff1f3;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.problem h2 {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.checklist li {
+  position: relative;
+  text-align: left;
+  font-size: 13px;
+  padding: 10px 10px 10px 30px;
+  margin-bottom: 8px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 13px;
+  width: 12px;
+  height: 12px;
+  border: 1px solid #e2555f;
+  border-radius: 2px;
+}
+
+/* ---------- 4. PHOTO ---------- */
+.photo-block {
+  width: 390px;
+  line-height: 0;
+}
+
+/* ---------- 5. SOLUTION ---------- */
+.solution {
+  padding: 32px 24px;
+  text-align: center;
+  background: #eef8fa;
+}
+
+.solution h2 {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.solution p {
+  font-size: 13px;
+  color: #555555;
+}
+
+/* ---------- 6. TASTE ---------- */
+.taste {
+  background: #ffffff;
+}
+
+.taste__photo {
+  width: 390px;
+  line-height: 0;
+}
+
+.taste__text {
+  padding: 24px 24px 32px;
+  text-align: center;
+}
+
+.taste__text h2 {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.icon-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.icon-row li {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: #fff1f3;
+  color: #e2555f;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* ---------- 7. REASON ---------- */
+.reasons {
+  padding: 40px 24px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.reasons h2 {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.reason-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  text-align: left;
+  padding: 14px 0;
+  border-bottom: 1px solid #f5e2e4;
+}
+
+.reason-list__num {
+  font-family: "Yu Mincho", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #e2555f;
+  width: 30px;
+  flex-shrink: 0;
+}
+
+.reason-list__body h3 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.reason-list__body p {
+  font-size: 12px;
+  color: #666666;
+}
+
+/* ---------- 8. COMMITMENT ---------- */
+.commitment {
+  padding: 40px 24px;
+  text-align: center;
+  background: #eef8fa;
+}
+
+.commitment h2 {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.step {
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+.step:last-child {
+  margin-bottom: 0;
+}
+
+.step__num {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #e2555f;
+  margin-bottom: 4px;
+}
+
+.step h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.step__photo {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  line-height: 0;
+}
+
+.step p {
+  font-size: 12px;
+  color: #666666;
+}
+
+/* ---------- 9. GIFT ---------- */
+.gift {
+  padding: 40px 24px;
+  text-align: center;
+  background: #fff1f3;
+}
+
+.gift h2 {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.gift > p {
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+.gift-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.gift-list li {
+  width: calc(50% - 5px);
+  background: #ffffff;
+  color: #e2555f;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 0;
+  border-radius: 8px;
+}
+
+/* ---------- 10. REVIEW ---------- */
+.voice {
+  padding: 40px 24px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.voice h2 {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.review {
+  text-align: left;
+  background: #fff1f3;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.review__stars {
+  color: #e2b93d;
+  font-size: 13px;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.review p {
+  font-size: 13px;
+  color: #444444;
+  margin-bottom: 8px;
+}
+
+.review__who {
+  font-size: 11px;
+  color: #999999;
+}
+
+/* ---------- 11. FAQ ---------- */
+.faq {
+  padding: 40px 24px 32px;
+  text-align: center;
+  background: #eef8fa;
+}
+
+.faq h2 {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.faq-item {
+  text-align: left;
+  padding: 14px 0;
+  border-bottom: 1px solid #dcecef;
+}
+
+.faq-item:first-child {
+  border-top: 1px solid #dcecef;
+}
+
+.faq-item dt {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e2555f;
+  margin-bottom: 6px;
+}
+
+.faq-item dd {
+  font-size: 12px;
+  color: #666666;
+}
+
+/* ---------- FINAL CTA (footer.jpg background) ---------- */
+.cta {
+  background-image: linear-gradient(rgba(60, 20, 24, 0.55), rgba(60, 20, 24, 0.55)), url("img/footer.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.cta__inner {
+  padding: 48px 24px 44px;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.cta .price {
+  color: #ffffff;
+}
+
+.cta .price small {
+  color: #f5dede;
+}
